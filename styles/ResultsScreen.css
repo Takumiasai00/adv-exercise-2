@@ -1,0 +1,180 @@
+.results-screen {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.results-content {
+  background: white;
+  border-radius: 20px;
+  padding: 60px 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+  animation: slideIn 0.5s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.results-title {
+  font-size: 44px;
+  color: #333;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.new-high-score {
+  font-size: 24px;
+  color: #fff;
+  background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  font-weight: 700;
+  animation: pulse 0.6s ease-in-out;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.performance-message {
+  font-size: 28px;
+  color: #667eea;
+  margin-bottom: 40px;
+  font-weight: 600;
+}
+
+.scores-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+@media (max-width: 600px) {
+  .scores-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+.score-box {
+  padding: 30px;
+  border-radius: 15px;
+  background: #f5f5f5;
+  border-left: 5px solid #667eea;
+}
+
+.score-box.highest-score {
+  border-left-color: #ffd700;
+}
+
+.score-label {
+  font-size: 14px;
+  color: #999;
+  margin-bottom: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.score-value {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+
+.score-number {
+  font-size: 48px;
+  font-weight: 700;
+  color: #333;
+}
+
+.score-total {
+  font-size: 24px;
+  color: #999;
+  font-weight: 500;
+}
+
+.score-percentage {
+  font-size: 20px;
+  color: #667eea;
+  font-weight: 700;
+}
+
+.score-box.highest-score .score-percentage {
+  color: #ffd700;
+}
+
+.home-button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 18px 60px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+  width: 100%;
+  max-width: 400px;
+}
+
+.home-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(102, 126, 234, 0.6);
+}
+
+.home-button:active {
+  transform: translateY(-1px);
+}
+
+@media (max-width: 600px) {
+  .results-content {
+    padding: 40px 25px;
+  }
+
+  .results-title {
+    font-size: 36px;
+  }
+
+  .performance-message {
+    font-size: 24px;
+  }
+
+  .score-number {
+    font-size: 40px;
+  }
+
+  .score-total {
+    font-size: 20px;
+  }
+
+  .home-button {
+    padding: 15px 30px;
+    font-size: 16px;
+  }
+}
